@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f0fdfa;
+    min-height: 100vh;
+    display: flex;
+    padding: 20px;
+}
+
+/* YEH HAI MAIN FIX */
+.main-wrapper {
+    display: flex;         /* Dono containers ko side-by-side karega */
+    flex-direction: row;   /* Aik hi line mein rakhega */
+    gap: 40px;             /* Beech ka fasla */
+    align-items: flex-start;
+}
+
+.sidebar {
+    width: 280px;
+    height: 600px;
+    background: linear-gradient(180deg, #f3fbfc 0%, rgb(173, 224, 213));
+    border-radius: 30px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.profile { text-align: center; margin-bottom: 40px; }
+.profile img { width: 80px; height: 80px; border-radius: 50%; border: 3px solid white; }
+
+.menu { flex-grow: 1; }
+.menu-item { display: flex; align-items: center; padding: 12px 20px; color: #8da2b5; cursor: pointer; }
+.menu-item i { font-size: 24px; margin-right: 15px; }
+
+.banner { 
+    background-color: #80deea; 
+    border-radius: 20px; 
+    padding: 20px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.container {
+    display: flex;
+    flex-direction: column; /* Cards ko vertical line mein rakhne ke liye */
+    gap: 20px;              /* Cards ke darmiyan barabar fasla */
+    background: #dcfce7;
+    padding: 30px;
+    border-radius: 30px;
+    width: 450px;
+}
+
+.line-under-title { width: 140px; height: 10px; background: rgba(255,255,255,0.5); border-radius: 10px; margin-bottom: 25px; }
+
+.game-card {
+    background: white;
+    border-radius: 20px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.game-card img { width: 55px; height: 55px; border-radius: 12px; }
+.game-info { flex-grow: 1; }
+.top-row { display: flex; justify-content: space-between; }
+.progress-bar { width: 100%; height: 10px; background: #f1f5f9; border-radius: 10px; margin-top: 8px; }
+.progress-fill { height: 100%; background: #2dd4bf; border-radius: 10px; }
